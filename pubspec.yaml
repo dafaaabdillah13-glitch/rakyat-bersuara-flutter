@@ -1,0 +1,26 @@
+name: flutter_pb_pa
+description: Aplikasi Rakyat Bersuara - Proyek Akhir Pemrograman Bergerak.
+publish_to: 'none'
+version: 1.5.0+6
+
+environment:
+  sdk: '>=3.8.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.4.2
+  path: ^1.9.1
+  image_picker: ^1.2.1
+  path_provider: ^2.1.5
+  flutter_local_notifications: ^20.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/branding/rakyat_bersuara_mark.png
